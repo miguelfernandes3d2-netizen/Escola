@@ -1,0 +1,1366 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#222;
+}
+
+/* ===========================
+   CORES
+=========================== */
+
+:root{
+
+    --rosa:#F7A8C8;
+    --pink:#FF2E8B;
+    --ciano:#2DD4E8;
+    --indigo:#6366A8;
+    --laranja:#F4B43A;
+
+    --escuro:#1E2235;
+    --branco:#FFFFFF;
+    --cinza:#F4F4F4;
+    --texto:#333;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    width:100%;
+    background:var(--escuro);
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 8%;
+
+    position:sticky;
+    top:0;
+
+    z-index:1000;
+
+}
+
+.logo h1{
+
+    color:white;
+    font-size:30px;
+
+}
+
+.logo span{
+
+    color:var(--pink);
+
+}
+
+nav ul{
+
+    display:flex;
+    list-style:none;
+    gap:35px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:var(--ciano);
+
+}
+
+.login{
+
+    background:var(--pink);
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+}
+
+.login:hover{
+
+    background:var(--laranja);
+
+    color:white;
+
+}
+.logo{
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.logo img{
+
+    width:65px;
+    height:65px;
+    object-fit:contain;
+
+}
+
+.logo-texto h1{
+
+    color:white;
+    font-size:28px;
+
+}
+
+.logo-texto p{
+
+    color:var(--ciano);
+    font-size:14px;
+
+}
+/* ===========================
+   BANNER (HERO)
+=========================== */
+
+.banner{
+
+    width:100%;
+    min-height:85vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    padding:80px 8%;
+
+    background:linear-gradient(
+        135deg,
+        var(--indigo),
+        var(--ciano),
+        var(--rosa)
+    );
+
+    color:var(--branco);
+
+}
+
+.banner .texto{
+
+    max-width:750px;
+
+}
+
+.banner h2{
+
+    font-size:3.5rem;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+}
+
+.banner p{
+
+    font-size:1.2rem;
+
+    margin-bottom:35px;
+
+    opacity:.95;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:var(--pink);
+
+    color:var(--branco);
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+
+}
+
+.btn:hover{
+
+    background:var(--laranja);
+
+    transform:translateY(-5px);
+
+    box-shadow:0 12px 30px rgba(0,0,0,.35);
+
+}
+/* ===========================
+   ACESSO RÁPIDO
+=========================== */
+
+.atalhos{
+
+    padding:80px 8%;
+
+    background:var(--cinza);
+
+}
+
+.atalhos h2{
+
+    text-align:center;
+
+    font-size:2.5rem;
+
+    margin-bottom:50px;
+
+    color:var(--escuro);
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.card{
+
+    background:var(--branco);
+
+    padding:40px 30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+    cursor:pointer;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 18px 35px rgba(0,0,0,.15);
+
+}
+
+.card i{
+
+    font-size:55px;
+
+    color:var(--pink);
+
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    font-size:24px;
+
+    color:var(--escuro);
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#666;
+
+    line-height:1.7;
+
+}
+
+.card:nth-child(2) i{
+
+    color:var(--ciano);
+
+}
+
+.card:nth-child(3) i{
+
+    color:var(--laranja);
+
+}
+/*====================
+ PESQUISA DE ACERVO
+ =====================*/
+
+ .pesquisa{
+padding: 90px 8%;
+background: var(--branco);
+margin-bottom: center;
+ }
+ .pesquisa h2{
+font-size: 2.5rem;
+color: var(--escuro);
+margin-bottom: 15px;
+ }
+ .pesquisa p{
+
+    color:#666;
+
+    margin-bottom:40px;
+
+    font-size:18px;
+
+}
+
+.barra{
+
+    max-width:800px;
+
+    margin:auto;
+
+    display:flex;
+
+    background:var(--branco);
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.barra input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    padding:20px 25px;
+
+    font-size:17px;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+.barra button{
+
+    width:80px;
+
+    border:none;
+
+    background:var(--pink);
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.barra button:hover{
+
+    background:var(--ciano);
+
+}
+/* ===========================
+   LIVROS EM DESTAQUE
+=========================== */
+
+.destaques{
+
+    padding:90px 8%;
+
+    background:var(--cinza);
+
+}
+
+.destaques h2{
+
+    text-align:center;
+
+    font-size:2.5rem;
+
+    color:var(--escuro);
+
+    margin-bottom:50px;
+
+}
+
+.livros{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+    gap:30px;
+
+}
+
+.livro{
+
+    background:var(--branco);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.livro:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+.livro img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+}
+
+.livro h3{
+
+    font-size:22px;
+
+    color:var(--escuro);
+
+    margin:20px 20px 10px;
+
+}
+
+.livro p{
+
+    margin:0 20px;
+
+    color:#666;
+
+    font-size:15px;
+
+}
+
+.livro .categoria{
+
+    display:inline-block;
+
+    margin:15px 20px;
+
+    padding:6px 14px;
+
+    background:var(--ciano);
+
+    color:white;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+}
+
+.livro button{
+
+    width:calc(100% - 40px);
+
+    margin:20px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:var(--pink);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.livro button:hover{
+
+    background:var(--laranja);
+
+}
+/* ===============
+   AVISOS
+================= */
+
+.avisos{
+
+    padding: 90px 8%;
+
+    background: var(--branco);
+}
+
+.avisos h2{
+
+    text-align: center;
+
+    font-size: 2.5rem;
+
+    color: var(--escuro);
+
+    margin-bottom: 45px;
+}
+
+.caixa{
+
+    max-width: 900px;
+
+    margin: auto;
+
+    background: var(--branco);
+
+    border-left: 8px solid var(--laranja);
+
+    border-radius: 18px;
+
+    padding: 35px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.caixa p{
+
+    font-size: 18px;
+
+    color: var(--texto);
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #e7e7e7;
+
+}
+
+.caixa p:last-child{
+
+    border: none;
+}
+
+/* ====================
+    HORÁRIO
+===================== */
+
+.horario{ 
+
+    padding: 90px 8%;
+
+    background: linear-gradient(135deg, var(--indigo), var(--ciano));
+
+    text-align: center;
+
+    color: white;
+
+}
+
+.horario h2{
+
+    font-size: 2.5rem;
+
+    margin-bottom: 25px;
+
+}
+
+.horario p{
+
+    font-size: 20px;
+
+    margin-bottom: 10px;
+
+    
+}
+
+.horario h3{
+
+    font-size: 40px;
+
+    color: var(--laranja);
+
+    margin-bottom: 15px;
+}
+
+.horario span{
+
+    display: inline-block;
+
+    margin-top: 10px;
+
+    padding:10px 20px;
+
+    background:rgba(255,255,255,.15);
+
+    border-radius:30px;
+
+}
+/* ===========================
+   RODAPÉ
+=========================== */
+
+footer{
+
+    background:var(--escuro);
+
+    color:var(--branco);
+
+    padding:60px 8% 25px;
+
+}
+
+.footer{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:40px;
+
+}
+
+.footer h2{
+
+    font-size:28px;
+
+    color:var(--rosa);
+
+    margin-bottom:15px;
+
+}
+
+.footer h3{
+
+    font-size:20px;
+
+    margin-bottom:15px;
+
+    color:var(--ciano);
+
+}
+
+.footer p{
+
+    color:#d6d6d6;
+
+    line-height:1.8;
+
+    margin-bottom:8px;
+
+}
+
+.footer ul{
+
+    list-style:none;
+
+}
+
+.footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+.footer ul li a{
+
+    text-decoration:none;
+
+    color:#d6d6d6;
+
+    transition:.3s;
+
+}
+
+.footer ul li a:hover{
+
+    color:var(--rosa);
+
+    padding-left:8px;
+
+}
+/* ===========================
+   SOBRE (HOME)
+=========================== */
+
+.sobre-resumo{
+
+    padding:90px 8%;
+
+    background:var(--branco);
+
+}
+
+.sobre-conteudo{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.sobre-imagem img{
+
+    width:100%;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.sobre-texto h2{
+
+    font-size:2.8rem;
+
+    color:var(--escuro);
+
+    margin-bottom:20px;
+
+}
+
+.sobre-texto p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#555;
+
+    margin-bottom:30px;
+
+}
+
+.sobre-texto .btn{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    background:var(--pink);
+
+    color:white;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.sobre-texto .btn:hover{
+
+    background:var(--ciano);
+
+    transform:translateY(-5px);
+
+}
+
+/* ===========================
+   REDES SOCIAIS
+=========================== */
+
+.redes{
+
+    display:flex;
+
+    gap:18px;
+
+    margin-top:20px;
+
+}
+
+.redes a{
+
+    width:45px;
+
+    height:45px;
+
+    background:rgba(255,255,255,.08);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.redes a:hover{
+
+    background:var(--pink);
+
+    transform:translateY(-5px);
+
+}
+
+/* ===========================
+   COPYRIGHT
+=========================== */
+.copyright{
+
+    margin-top:45px;
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+    padding-top:20px;
+
+    text-align:center;
+
+    color:#bdbdbd;
+
+    font-size:15px;
+}
+
+/* ===========================
+   ANIMAÇÕES E EFEITOS GERAIS
+=========================== */
+
+/* Animação suave ao aparecer na tela */
+@keyframes fadeUp {
+    from{
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-up{
+    animation: fadeUp .8s ease forwards;
+}
+
+/* Zoom suave */
+
+.zoom{
+    transition: transform .35s ease;
+}
+
+.zoom:hover{
+    transform: scale(1.05);
+}
+
+/* Brilho nos botões */
+
+.btn,
+.btn-saiba,
+.btn-pesquisar{
+
+    transition:
+        background .3s,
+        transform .25s,
+        box-shadow .3s;
+}
+
+.btn:hover,
+.btn-saiba:hover,
+.btn-pesquisar:hover{
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.18);
+}
+
+/* Cards */
+
+.card,
+.livro-card,
+.aviso-card{
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.card:hover,
+.livro-card:hover,
+.aviso-card:hover{
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 18px 35px rgba(0,0,0,.15);
+}
+
+/* Links */
+
+a{
+    transition: .3s;
+}
+
+a:hover{
+    color: var(--pink);
+}
+/* ===========================
+   BOTÃO WHATSAPP FLUTUANTE
+=========================== */
+
+.whatsapp{
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 65px;
+    height: 65px;
+
+    border-radius: 50%;
+
+    background: #25D366;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 32px;
+
+    text-decoration: none;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.25);
+
+    z-index: 999;
+
+    transition: .3s;
+}
+
+.whatsapp:hover{
+
+    transform: scale(1.12);
+
+    background: #1ebe5d;
+}
+
+.whatsapp img{
+
+    width: 34px;
+}
+/* ===========================
+   BOTÃO VOLTAR AO TOPO
+=========================== */
+
+#topo{
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 105px;
+
+    width: 52px;
+    height: 52px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: var(--pink);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 22px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: .35s;
+
+    box-shadow: 0 8px 18px rgba(0,0,0,.2);
+
+    z-index: 998;
+}
+
+#topo.show{
+
+    opacity: 1;
+    visibility: visible;
+}
+
+#topo:hover{
+
+    background: var(--ciano);
+
+    transform: translateY(-4px);
+}
+/* ===========================
+   SCROLLBAR PERSONALIZADA
+=========================== */
+
+::-webkit-scrollbar{
+
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+
+    background: var(--cinza);
+}
+
+::-webkit-scrollbar-thumb{
+
+    background: var(--pink);
+
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background: var(--indigo);
+}
+/* ==========================================================
+   RESPONSIVIDADE
+========================================================== */
+
+/* ---------- Tablets ---------- */
+
+@media (max-width: 992px) {
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 70px 5%;
+    }
+
+    .hero-content{
+        max-width: 100%;
+    }
+
+    .hero-content h1{
+        font-size: 2.5rem;
+    }
+
+    .hero-content p{
+        margin: auto;
+    }
+
+    .hero-image{
+        margin-top: 20px;
+    }
+
+    .hero-image img{
+        max-width: 420px;
+    }
+
+    .cards-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .livros-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .avisos-container{
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-texto{
+        max-width: 100%;
+    }
+
+}
+/* ---------- Celulares ---------- */
+
+@media (max-width:768px){
+
+    section{
+        padding: 60px 6%;
+    }
+
+    .section-title{
+        font-size: 2rem;
+    }
+
+    .hero{
+        padding-top: 120px;
+    }
+
+    .hero-content h1{
+        font-size: 2rem;
+        line-height: 1.3;
+    }
+
+    .hero-content p{
+        font-size: 1rem;
+    }
+
+    .cards-container{
+        grid-template-columns: 1fr;
+    }
+
+    .livros-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .horario-box{
+        padding: 30px 20px;
+    }
+
+    .footer-container{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+}
+/* ---------- Celulares pequenos ---------- */
+
+@media (max-width:480px){
+
+    .logo img{
+        width: 55px;
+    }
+
+    .hero-content h1{
+        font-size: 1.7rem;
+    }
+
+    .hero-content p{
+        font-size: .95rem;
+    }
+
+    .btn,
+    .btn-saiba,
+    .btn-pesquisar{
+
+        width: 100%;
+        text-align: center;
+    }
+
+    .card,
+    .livro-card,
+    .aviso-card{
+
+        padding: 20px;
+    }
+
+    .section-title{
+        font-size: 1.8rem;
+    }
+
+    .whatsapp{
+
+        width: 58px;
+        height: 58px;
+    }
+
+    .whatsapp img{
+        width: 30px;
+    }
+
+    #topo{
+
+        width: 46px;
+        height: 46px;
+
+        bottom: 95px;
+    }
+
+}
+/* ==================================================
+   PÁGINA SOBRE - HISTÓRIA
+================================================== */
+
+.page-banner{
+
+    background: linear-gradient(135deg,
+            var(--indigo),
+            var(--pink));
+
+    color: var(--branco);
+
+    text-align: center;
+
+    padding: 120px 8% 90px;
+}
+
+.page-banner h1{
+
+    font-size: 3rem;
+
+    margin-bottom: 15px;
+}
+
+.page-banner p{
+
+    max-width: 700px;
+
+    margin: auto;
+
+    font-size: 1.1rem;
+
+    line-height: 1.8;
+}
+
+/* História */
+
+.historia{
+
+    padding: 90px 8%;
+
+    background: var(--branco);
+}
+
+.historia-container{
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 60px;
+
+    flex-wrap: wrap;
+}
+
+.historia-imagem{
+
+    flex: 1;
+}
+
+.historia-imagem img{
+
+    width: 100%;
+
+    border-radius: 18px;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+
+    transition: .4s;
+}
+
+.historia-imagem img:hover{
+
+    transform: scale(1.02);
+}
+
+.historia-texto{
+
+    flex: 1;
+}
+
+.historia-texto .subtitulo{
+
+    display: inline-block;
+
+    color: var(--pink);
+
+    font-weight: 600;
+
+    margin-bottom: 12px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+.historia-texto h2{
+
+    color: var(--escuro);
+
+    font-size: 2.3rem;
+
+    margin-bottom: 20px;
+}
+
+.historia-texto p{
+
+    color: var(--texto);
+
+    line-height: 1.9;
+
+    margin-bottom: 18px;
+
+    text-align: justify;
+}
